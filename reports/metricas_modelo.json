@@ -1,0 +1,6 @@
+{
+    "modelo": "RandomForestClassifier",
+    "acuracia": 0.94,
+    "f1_score": 0.92,
+    "data_registro": "2026-06-24T11:32:12"
+}
